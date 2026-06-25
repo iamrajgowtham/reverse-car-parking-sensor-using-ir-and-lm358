@@ -41,10 +41,11 @@ The system utilizes an **Active IR Sensor Pair**:
 
 ### 2. Multi-Stage Comparator Logic (IC LM358)
 The **IC LM358** contains dual operational amplifiers configured as open-loop **Voltage Comparators**:
-* The inverting terminal (`-`) of each comparator is connected to a dedicated **10kΩ Potentiometer**, establishing a fixed reference voltage ($V_{	ext{ref1}}, V_{	ext{ref2}}, V_{	ext{ref3}}$).
-* The non-inverting terminal (`+`) of all comparators receives the dynamic voltage signal ($V_{	ext{sig}}$) from the IR receiver photodiode.
-* **Logic:** $$	ext{If } V_{	ext{sig}} > V_{	ext{ref}} \longrightarrow 	ext{Output is HIGH (~9V)} \longrightarrow 	ext{LED/Buzzer Activates}$$
-  $$	ext{If } V_{	ext{sig}} < V_{	ext{ref}} \longrightarrow 	ext{Output is LOW (0V)} \longrightarrow 	ext{LED/Buzzer Deactivates}$$
+* The inverting terminal (`-`) of each comparator is connected to a dedicated **10kΩ Potentiometer**, establishing a fixed reference voltage ($V_{\text{ref1}}, V_{\text{ref2}}, V_{\text{ref3}}$).
+* The non-inverting terminal (`+`) of all comparators receives the dynamic voltage signal ($V_{\text{sig}}$) from the IR receiver photodiode.
+* **Logic:** $$\text{If } V_{\text{sig}} > V_{\text{ref}} \longrightarrow \text{Output is HIGH (~9V)} \longrightarrow \text{LED/Buzzer Activates}$$
+
+$$\text{If } V_{\text{sig}} < V_{\text{ref}} \longrightarrow \text{Output is LOW (0V)} \longrightarrow \text{LED/Buzzer Deactivates}$$
 
 By tuning the three independent potentiometers, the circuit is calibrated to trip at three distinct physical distance thresholds, establishing a proximity warning sequence as the target gets progressively closer.
 
